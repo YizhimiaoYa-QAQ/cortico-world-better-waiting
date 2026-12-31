@@ -1,8 +1,8 @@
 # Better Waiting（更好的等待）
 
-[![npm](https://img.shields.io/npm/v/cortico-world-completion-watch)](https://www.npmjs.com/package/cortico-world-completion-watch)
+[![npm](https://img.shields.io/npm/v/cortico-world-better-waiting)](https://www.npmjs.com/package/cortico-world-better-waiting)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-YizhimiaoYa--QAQ%2Fcortico--world--completion--watch-181717?logo=github)](https://github.com/YizhimiaoYa-QAQ/cortico-world-completion-watch)
+[![GitHub](https://img.shields.io/badge/GitHub-YizhimiaoYa--QAQ%2Fcortico--world--better--waiting-181717?logo=github)](https://github.com/YizhimiaoYa-QAQ/cortico-world-better-waiting)
 
 一个 [Coopanion](https://github.com/Pal-AI-Lab/Coopanion) World 扩展。
 
@@ -16,7 +16,7 @@ Better Waiting 在「被等的那件事结束」的瞬间推送一条 `trigger: 
 
 所有事件均为 `flush` 触发，不排队、不等待下一拍。
 
-> 如果这个扩展帮到了你，欢迎去 [GitHub 仓库](https://github.com/YizhimiaoYa-QAQ/cortico-world-completion-watch) 点个 Star ⭐，有问题、有想法也欢迎在那里提 Issue ₍ᐢ.ˬ.ᐢ₎♡
+> 如果这个扩展帮到了你，欢迎去 [GitHub 仓库](https://github.com/YizhimiaoYa-QAQ/cortico-world-better-waiting) 点个 Star ⭐，有问题、有想法也欢迎在那里提 Issue ₍ᐢ.ˬ.ᐢ₎♡
 
 ---
 
@@ -65,13 +65,13 @@ Better Waiting 在「被等的那件事结束」的瞬间推送一条 `trigger: 
 在 Coopanion 的扩展页安装：
 
 ```text
-cortico-world-completion-watch
+cortico-world-better-waiting
 ```
 
 或在数据目录的 `extensions` 下用 pnpm 安装：
 
 ```powershell
-pnpm add cortico-world-completion-watch@0.2.0
+pnpm add cortico-world-better-waiting@0.2.0
 ```
 
 ### 手动登记
@@ -81,7 +81,7 @@ pnpm add cortico-world-completion-watch@0.2.0
 1. `extensions/world-owners.json` 中增加：
 
    ```json
-   "completion-watch": "cortico-world-completion-watch"
+   "completion-watch": "cortico-world-better-waiting"
    ```
 
 2. `home/companion/config.json` 的 `worlds` 中增加：

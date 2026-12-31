@@ -1,4 +1,8 @@
-﻿# Changelog
+# Changelog
+
+## 0.4.0 — 2027-01-01
+
+- 更名：中文名「完成提醒」→「更好的等待」，英文 Completion Watch → Better Waiting；npm 包名与 GitHub 仓库改为 cortico-world-better-waiting（World id 仍为 completion-watch，配置键与工具名不变）。
 
 ## 0.3.1 — 2026-12-20
 

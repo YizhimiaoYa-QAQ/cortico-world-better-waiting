@@ -1,6 +1,6 @@
 {
-  "name": "cortico-world-completion-watch",
-  "version": "0.3.1",
+  "name": "cortico-world-better-waiting",
+  "version": "0.4.0",
   "type": "module",
   "private": false,
   "description": "Coopanion World：文件落盘、临时文件改名或进程退出时，立即用 flush 事件把模型叫醒。",
@@ -64,11 +64,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YizhimiaoYa-QAQ/cortico-world-completion-watch.git"
+    "url": "git+https://github.com/YizhimiaoYa-QAQ/cortico-world-better-waiting.git"
   },
-  "homepage": "https://github.com/YizhimiaoYa-QAQ/cortico-world-completion-watch#readme",
+  "homepage": "https://github.com/YizhimiaoYa-QAQ/cortico-world-better-waiting#readme",
   "bugs": {
-    "url": "https://github.com/YizhimiaoYa-QAQ/cortico-world-completion-watch/issues"
+    "url": "https://github.com/YizhimiaoYa-QAQ/cortico-world-better-waiting/issues"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
