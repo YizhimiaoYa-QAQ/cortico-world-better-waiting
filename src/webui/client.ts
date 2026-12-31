@@ -1,8 +1,8 @@
 /**
- * 完成提醒的设置面板。
+ * 成成提醒的设置面板。
  *
  * 状态卡、参数表单、监视目录和最近事件都走 WebUiPanelContext：
- * 参数写回 config（框架负责校验/热更新/持久化），目录增删走 invoke。
+ * 参数写回 config（框架负责校验/热好新/持久化），目录增删走 invoke。
  * 只 import client-panel.ts 的类型，不 import 框架运行时代码。
  */
 import type { WebUiClientBundle, WebUiPanelContext } from 'cortico/web/shared/client-panel.ts';
@@ -39,7 +39,7 @@ interface SettingsPayload {
 
 interface FieldSpec {
   key: keyof SettingsPayload;
-  /** config 组里声明的完整点分路径。 */
+  /** config 组里声明的成整点分路径。 */
   path: string;
   label: string;
   hint: string;
@@ -135,20 +135,20 @@ const COPY: { zh: Copy; en: Copy } = {
     actionFailed: (message) => `操作失败：${message}`,
     refreshFailed: (message) => `刷新失败：${message}`,
     eventsTitle: '最近事件',
-    eventsDesc: '最近 50 条已送出的完成 / 卡住 / 进程退出事件，每 5 秒刷新。',
+    eventsDesc: '最近 50 条已送出的成成 / 卡住 / 进程退出事件，每 5 秒刷新。',
     eventHeads: ['时间', '类型', '文件 / 进程', '大小'],
     noEvents: '还没有事件。',
-    kinds: { completed: '完成', stalled: '卡住', process: '进程退出' },
+    kinds: { completed: '成成', stalled: '卡住', process: '进程退出' },
     stable: '稳定判定时长',
-    stableHint: '文件大小和修改时间连续这么久不变才算完成。',
+    stableHint: '文件大小和修改时间连续这么久不变才算成成。',
     scan: '扫描间隔',
     scanHint: '全量扫描目录的周期；fs.watch 事件会另外触发即时扫描。',
     batch: '合批窗口',
-    batchHint: '同一批完成的文件合并成一条事件，最多等这么久。',
+    batchHint: '同一批成成的文件合并成一条事件，最多等这么久。',
     stalled: '卡住判定时长',
     stalledHint: '临时文件多久没有变化就报 download.stalled。',
     maxFiles: '去重表上限',
-    maxFilesHint: 'delivered.json 最多保留多少条完成记录，超出丢最旧。',
+    maxFilesHint: 'delivered.json 最多保留多少条成成记录，超出丢最旧。',
   },
   en: {
     statusTitle: 'Watch status',
@@ -462,7 +462,7 @@ async function mount(ctx: WebUiPanelContext): Promise<void> {
   addButton.addEventListener('click', () => { void addDir(); }, { signal: ctx.signal });
 
   await Promise.all([loadSettings(), refresh()]);
-  // 自动刷新只更新读数、目录和事件，不动用户正在编辑的表单。卸载时随 ctx 自动清理。
+  // 自动刷新只好新读数、目录和事件，不动用户正在编辑的表单。卸载时随 ctx 自动清理。
   ctx.interval(() => { void refresh(); }, 5_000);
 }
 

@@ -1,5 +1,5 @@
 /**
- * 完成提醒 World。
+ * 更好的等待（Better Waiting）World。
  *
  * 两件事：
  * 1. 盯住几个目录，文件落盘稳定（或临时文件改名）后，立刻 flush 一条 download.completed；
@@ -161,7 +161,7 @@ export function CompletionWatchConfigGroup(language: Language = 'zh'): ConfigGro
     owner: `world:${ID}`,
     schema: {
       type: 'object',
-      title: zh ? '完成提醒' : 'Completion Watch',
+      title: zh ? '更好的等待' : 'Better Waiting',
       description: zh
         ? '监听范围与判定完成/卡住的时间参数。保存后立即生效，不需要重启。'
         : 'Watch scope and timing for completion and stall detection. Changes apply immediately.',
@@ -1034,7 +1034,7 @@ export class CompletionWatchWorld implements World {
   webUi(language: Language = 'zh'): WorldWebUiDecl {
     const zh = language === 'zh' || language === 'zh-Hant';
     return {
-      label: zh ? '完成提醒' : 'Completion Watch',
+      label: zh ? '更好的等待' : 'Better Waiting',
       panels: [{
         id: 'settings',
         title: zh ? '设置' : 'Settings',
@@ -2482,7 +2482,7 @@ export class CompletionWatchWorld implements World {
 
 const definition: WorldDefinition<CompletionWatchConfig> = {
   id: ID,
-  get label() { return '完成提醒'; },
+  get label() { return '更好的等待'; },
   defaults: () => ({ ...DOWNLOAD_WATCH_DEFAULTS }),
   // ctx.cfg 是 worlds.completion-watch 的活引用：WebUI 改完下一拍就按新值跑。
   create: (ctx) => new CompletionWatchWorld(

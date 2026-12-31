@@ -574,7 +574,7 @@ test('WebUI 声明：settings 面板与 completion-watch 配置组形状合法',
   const { world } = await createHarness(t);
   const decl = world.webUi('zh');
   assert.ok(decl, '应实现 webUi()');
-  assert.equal(decl.label, '完成提醒');
+  assert.equal(decl.label, '更好的等待');
   assert.equal(decl.panels?.length, 1);
   const panel = decl.panels![0];
   assert.equal(panel.id, 'settings');
@@ -621,7 +621,7 @@ test('WebUI 声明：settings 面板与 completion-watch 配置组形状合法',
   }
   // 英文声明同样齐备，label 按语言。
   const en = world.webUi('en');
-  assert.equal(en.label, 'Completion Watch');
+  assert.equal(en.label, 'Better Waiting');
   assert.equal(en.panels?.[0].id, 'settings');
   assert.equal(en.config?.[0].id, 'completion-watch');
   assert.equal(en.config?.[0].schema.properties['worlds.completion-watch.scope'].title, 'Watch scope');

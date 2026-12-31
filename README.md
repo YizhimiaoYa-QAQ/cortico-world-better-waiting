@@ -1,4 +1,4 @@
-# Completion Watch（完成提醒）
+# Better Waiting（更好的等待）
 
 [![npm](https://img.shields.io/npm/v/cortico-world-completion-watch)](https://www.npmjs.com/package/cortico-world-completion-watch)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
@@ -7,7 +7,7 @@
 一个 [Coopanion](https://github.com/Pal-AI-Lab/Coopanion) World 扩展。
 
 它解决的问题很具体：模型发起下载或长任务之后，只能靠 `Start-Sleep` 猜时间、反复醒来查看结果，既浪费名额又浪费时间。
-Completion Watch 在「被等的那件事结束」的瞬间推送一条 `trigger: 'flush'` 事件，直接叫醒模型。
+Better Waiting 在「被等的那件事结束」的瞬间推送一条 `trigger: 'flush'` 事件，直接叫醒模型。
 
 覆盖两类场景：
 
@@ -147,7 +147,7 @@ pnpm add cortico-world-completion-watch@0.2.0
 
 ## WebUI 设置面板
 
-World 页的「完成提醒」提供设置面板（`webUi()` 声明，产物为 `dist/webui.js` 与 `dist/webui.css`）：
+World 页的「更好的等待」提供设置面板（`webUi()` 声明，产物为 `dist/webui.js` 与 `dist/webui.css`）：
 
 - **守望状态**：当前监听范围、监视目录数、正在跟踪的文件数、最近一次事件时间、监视中的进程数。
 - **判定参数**：监听范围（`own` / `all` 两档切换）与上表 5 个数值参数的编辑与保存；保存走框架配置面（校验、热更新、持久化），下一拍生效，无需重启。切到 `own` 时会提示只报登记过的进程/文件与助手添加的目录。
